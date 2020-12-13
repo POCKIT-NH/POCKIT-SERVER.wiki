@@ -13,7 +13,7 @@
 | <a href='https://github.com/SOPT27-WEBXSERVER/SERVER/wiki/%EC%83%81%EC%84%B8_%EC%B6%9C%EC%97%B0%EC%A7%84-%EC%A0%95%EB%B3%B4'> 수량 선택</a> | 상품 상세보기 | /order | GET |
 | <a href='https://github.com/SOPT27-WEBXSERVER/SERVER/wiki/%EC%83%81%EC%84%B8_%EC%B6%9C%EC%97%B0%EC%A7%84-%EC%A0%95%EB%B3%B4'> 주문 결제 화면 입력</a> | 결제 화면 | /order/pay | GET |
 | <a href='https://github.com/SOPT27-WEBXSERVER/SERVER/wiki/%EC%83%81%EC%84%B8_%EC%B6%9C%EC%97%B0%EC%A7%84-%EC%A0%95%EB%B3%B4'> 결제(농협 API사용)</a> | 결제 화면 | /nhpay | GET |
-| <a href='https://github.com/SOPT27-WEBXSERVER/SERVER/wiki/%EC%83%81%EC%84%B8_%EC%B6%9C%EC%97%B0%EC%A7%84-%EC%A0%95%EB%B3%B4'> 장바구니 기능</a> | 장바구니 화면 | /cart | GET |
+| <a href='https://github.com/POCKIT-NH/POCKIT-SERVER/wiki/%EC%9E%A5%EB%B0%94%EA%B5%AC%EB%8B%88-%EC%A1%B0%ED%9A%8C'> 장바구니 기능</a> | 장바구니 화면 | /cart | GET |
 
 
 
